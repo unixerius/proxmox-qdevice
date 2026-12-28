@@ -6,6 +6,7 @@ on:
     paths:
       - Dockerfile-bookworm
       - Dockerfile-trixie
+      - Dockerfile-trixie-dhi
   schedule:
     - cron: "0 0 * * 6"
   workflow_dispatch:
@@ -26,7 +27,7 @@ jobs:
 
     strategy:
       matrix:
-        debianver: [bookworm, trixie]
+        debianver: [bookworm, trixie, trixie-dhi]
       fail-fast: false
 
     permissions:
